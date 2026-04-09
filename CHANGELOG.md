@@ -2,6 +2,14 @@
 
 ---
 
+## [ v0.0.3 ]
+
+**⬩ whats new**
+
+- add files via upload
+
+---
+
 ## [ v0.0.2 ]
 
 **⬩ whats new**
